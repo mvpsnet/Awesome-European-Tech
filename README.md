@@ -142,6 +142,7 @@ Please take a look at: [Index](#index), [Acceptance Criteria](#acceptance-criter
 - [Scaleway](https://www.scaleway.com) 🇫🇷 - Developer-friendly cloud and bare-metal solutions.
 - [Seeweb](https://www.seeweb.it) 🇮🇹 - High-performance Italian cloud hosting.
 - [STACKIT](https://www.stackit.de) 🇩🇪 - Cloud platform for businesses.
+- [Stakater Cloud](https://www.stakater.cloud) 🇸🇪 - Managed Red Hat OpenShift hosted in the Netherlands, with an optional pre-integrated developer platform.
 - [Tebi](https://tebi.io) 🇨🇾 - Object storage.
 - [Tresorit](https://tresorit.com/) 🇨🇭 - End-to-end encrypted file sharing for enterprises.
 - [Thalassa Cloud](https://thalassa.cloud/services/european-cloud/) 🇳🇱 - Cloud Services focussed around Kubernetes and Cloud Native.
